@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Desa Pojokrejo</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8faf6;
+            color: #26352b;
+        }
+
+        header {
+            background: #173d2b;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            color: white;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #b7d88c;
+        }
+
+        
+.hero {
+    height: 350px;
+    background: #e8f1e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 8%;
+    color: #173d2b;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #526357;
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background: #245b3d;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+        section {
+            padding: 75px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            color: #245b3d;
+            margin-bottom: 12px;
+        }
+
+        .section-title p {
+            color: #777;
+        }
+
+        .profil {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .profil img {
+            width: 50%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .profil-text {
+            flex: 1;
+            line-height: 1.9;
+        }
+
+        .profil-text h3 {
+            font-size: 27px;
+            color: #245b3d;
+            margin-bottom: 15px;
+        }
+
+        .statistik {
+            background: #245b3d;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            text-align: center;
+            gap: 20px;
+            color: white;
+        }
+
+        .statistik h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,.08);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 22px;
+        }
+
+        .card h3 {
+            color: #245b3d;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .berita {
+            background: #edf3e9;
+        }
+
+        .kontak {
+            background: #173d2b;
+            color: white;
+            text-align: center;
+        }
+
+        .kontak h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .kontak p {
+            line-height: 2;
+        }
+
+        footer {
+            background: #102b1e;
+            color: #ccc;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            .profil {
+                flex-direction: column;
+            }
+
+            .profil img {
+                width: 100%;
+            }
+
+            .statistik {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">DESA POJOKREJO</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#profil">Profil</a>
+            <a href="#potensi">Potensi</a>
+            <a href="#berita">Berita</a>
+            <a href="#galeri">Galeri</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <div class="hero-content">
+            <h1>Selamat Datang di Desa Pojokrejo</h1>
+
+            <p>
+                Desa yang asri, damai, dan penuh kebersamaan.
+                Bersama membangun desa menuju masa depan
+                yang lebih maju dan sejahtera.
+            </p>
+
+            <a href="#profil">Jelajahi Desa</a>
+        </div>
+    </div>
+
+    <section id="profil">
+        <div class="section-title">
+            <h2>Profil Desa</h2>
+            <p>Mengenal lebih dekat Desa Pojokrejo</p>
+        </div>
+
+        <div class="profil">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800" alt="Pemandangan desa">
+
+            <div class="profil-text">
+                <h3>Tentang Desa Kami</h3>
+
+                <p>
+                    Desa Pojokrejo merupakan desa yang berada
+                    di Kecamatan Kesamben. Desa ini memiliki
+                    lingkungan yang nyaman, masyarakat yang
+                    ramah, serta budaya gotong royong yang
+                    masih terjaga.
+                </p>
+
+                <br>
+
+                <p>
+                    Dengan potensi alam dan sumber daya
+                    masyarakat, Desa Pojokrejo terus
+                    berkembang untuk menciptakan kehidupan
+                    yang lebih baik.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="statistik">
+        <div>
+            <h2>01</h2>
+            <p>Desa</p>
+        </div>
+
+        <div>
+            <h2>06</h2>
+            <p>Dusun (Contoh)</p>
+        </div>
+
+        <div>
+            <h2>100%</h2>
+            <p>Semangat Gotong Royong</p>
+        </div>
+
+        <div>
+            <h2>2026</h2>
+            <p>Tahun Informasi</p>
+        </div>
+    </section>
+
+    <section id="potensi">
+        <div class="section-title">
+            <h2>Potensi Desa</h2>
+            <p>Kekayaan dan keunggulan desa kami</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="pertanian.jpg" alt="Pertanian">
+
+                <div class="card-content">
+                    <h3>Pertanian</h3>
+                    <p>
+                        Pertanian menjadi salah satu potensi
+                        ekonomi masyarakat desa.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="wisata alam.jpeg" alt="Alam">
+
+                <div class="card-content">
+                    <h3>Wisata Alam</h3>
+                    <p>
+                        Lingkungan alam yang hijau dan
+                        suasana pedesaan yang menenangkan.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="budaya dedsa.jpg" alt="Masyarakat">
+
+                <div class="card-content">
+                    <h3>Budaya Masyarakat</h3>
+                    <p>
+                        Menjaga tradisi, budaya, dan
+                        kebersamaan antarwarga.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="berita" id="berita">
+        <div class="section-title">
+            <h2>Informasi Desa</h2>
+            <p>Kegiatan dan informasi masyarakat</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="musyawarah desa.jpeg" alt="Musyawarah">
+
+                <div class="card-content">
+                    <h3>Musyawarah Desa</h3>
+                    <p>
+                        Kegiatan musyawarah untuk
+                        membahas perkembangan desa.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="gotong royong.jpg" alt="Kerja bakti">
+
+                <div class="card-content">
+                    <h3>Gotong Royong</h3>
+                    <p>
+                        Masyarakat bekerja sama menjaga
+                        kebersihan lingkungan desa.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="kreativitas.jpeg" alt="Olahraga">
+
+                <div class="card-content">
+                    <h3>Kegiatan Pemuda</h3>
+                    <p>
+                        Mengembangkan kreativitas
+                        dan semangat generasi muda.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="galeri">
+        <div class="section-title">
+            <h2>Galeri Desa</h2>
+            <p>Keindahan dan aktivitas Desa Pojokrejo</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="pemandanngan sawah.jpeg" alt="Sawah desa">
+                <div class="card-content">
+                    <h3>Pemandangan Sawah</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="keindahan.jpg" alt="Pemandangan alam">
+                <div class="card-content">
+                    <h3>Keindahan Alam</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="musyawarh.jpeg" alt="Kebersamaan warga">
+                <div class="card-content">
+                    <h3>Kebersamaan Warga</h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="kontak" id="kontak">
+        <h2>Kontak Desa</h2>
+
+        <p>Desa Pojokrejo</p>
+        <p>Kecamatan Kesamben</p>
+        <p>Kabupaten Jombang, Jawa Timur</p>
+        <p>Email: desapojokrejo@gmail.com</p>
+        <p>Telepon: 0857-3383-5336</p>
+    </section>
+
+    <footer>
+        <p>
+            &copy; 2026 Desa Pojokrejo.
+            Website Profil Desa.
+        </p>
+    </footer>
+
+</body>
+</html>
